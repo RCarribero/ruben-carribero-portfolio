@@ -1,0 +1,110 @@
+{
+  "common": {
+    "siteName": "Rubén Carribero",
+    "tagline": "Desarrollador Full Stack enfocado en Backend",
+    "locale": "es",
+    "themeToggle": "Cambiar tema",
+    "languageToggle": "Cambiar idioma",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "viewMore": "Ver más",
+    "download": "Descargar",
+    "send": "Enviar",
+    "present": "Actualidad"
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "skills": "Stack",
+    "education": "Formación",
+    "contact": "Contacto"
+  },
+  "home": {
+    "greeting": "Hola, soy",
+    "role": "Desarrollador Full Stack especializado en Backend",
+    "description": "Construyo aplicaciones web escalables, plataformas multiagente con IA y sistemas empresariales desde Sanlúcar de Barrameda.",
+    "ctaProjects": "Ver proyectos",
+    "ctaContact": "Contactar",
+    "summaryTitle": "Trayectoria Profesional",
+    "summaryText": "Experiencia desarrollando software en entornos empresariales, desde el soporte técnico hasta el desarrollo full stack de plataformas complejas.",
+    "featuredProjectsTitle": "Proyectos Destacados",
+    "featuredProjectsSubtitle": "Una selección de trabajos personales y profesionales.",
+    "stackTitle": "Stack Tecnológico",
+    "stackSubtitle": "Tecnologías con las que trabajo habitualmente.",
+    "contactCtaTitle": "¿Hablamos de tu próximo proyecto?",
+    "contactCtaText": "Estoy abierto a nuevas oportunidades y colaboraciones.",
+    "contactCtaButton": "Contactar"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "subtitle": "Conoce un poco más sobre mi trayectoria y forma de trabajar.",
+    "bioTitle": "Mi historia",
+    "bioText": "Soy Rubén Carribero, desarrollador full stack con especial interés por el backend, la arquitectura de software y las plataformas de inteligencia artificial. Mi camino profesional comenzó en el soporte técnico y ha evolucionado hacia el diseño y desarrollo de sistemas completos.",
+    "valuesTitle": "Valores",
+    "values": [
+      { "title": "Calidad", "text": "Código limpio, mantenible y bien probado." },
+      { "title": "Aprendizaje continuo", "text": "Siempre explorando nuevas tecnologías y patrones." },
+      { "title": "Orientación a resultados", "text": "Enfocado en resolver problemas reales de negocio." }
+    ],
+    "interestsTitle": "Intereses",
+    "interests": "Inteligencia artificial, arquitectura de software, open source, deporte y la cultura del sur de España."
+  },
+  "experience": {
+    "title": "Experiencia",
+    "subtitle": "Trayectoria profesional",
+    "present": "Actualidad",
+    "technologies": "Tecnologías"
+  },
+  "projects": {
+    "title": "Proyectos",
+    "subtitle": "Trabajos destacados",
+    "viewProject": "Ver proyecto",
+    "viewCode": "Ver código",
+    "technologies": "Tecnologías"
+  },
+  "skills": {
+    "title": "Stack",
+    "subtitle": "Tecnologías y herramientas"
+  },
+  "education": {
+    "title": "Formación",
+    "subtitle": "Estudios y certificaciones"
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "¿Hablamos?",
+    "availability": "Disponible para incorporación — Presencial / Híbrido / Remoto / Viajes",
+    "intro": "Estoy abierto a nuevas oportunidades y colaboraciones. Si tienes un proyecto en mente o simplemente quieres saludar, no dudes en escribirme.",
+    "form": {
+      "name": "Nombre",
+      "namePlaceholder": "Tu nombre",
+      "email": "Email",
+      "emailPlaceholder": "tu@email.com",
+      "message": "Mensaje",
+      "messagePlaceholder": "¿En qué puedo ayudarte?",
+      "submit": "Enviar mensaje",
+      "success": "Mensaje enviado correctamente.",
+      "error": "Ha ocurrido un error. Inténtalo de nuevo."
+    },
+    "cvTitle": "¿Prefieres ver mi CV en PDF?",
+    "cvText": "Resumen detallado de mi experiencia, stack técnico y formación.",
+    "cvButton": "Descargar CV",
+    "thankYou": {
+      "title": "Mensaje enviado",
+      "message": "Gracias por contactar. He recibido tu mensaje y te responderé lo antes posible.",
+      "backHome": "Volver al inicio"
+    },
+    "links": {
+      "email": "Email",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "location": "Ubicación"
+    }
+  },
+  "footer": {
+    "rights": "© {year} Rubén Carribero. Built with precision.",
+    "links": "Enlaces"
+  }
+}

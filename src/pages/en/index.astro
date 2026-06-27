@@ -1,0 +1,25 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import Hero from '../../components/sections/Hero.astro';
+import Summary from '../../components/sections/Summary.astro';
+import FeaturedProjects from '../../components/sections/FeaturedProjects.astro';
+import StackOverview from '../../components/sections/StackOverview.astro';
+import ContactCta from '../../components/sections/ContactCta.astro';
+import { t } from '../../i18n/ui';
+
+const lang = 'en';
+---
+
+<PageLayout
+  title={`${t(lang, 'common.siteName')} - ${t(lang, 'home.role')}`}
+  description={t(lang, 'home.description')}
+  lang={lang}
+>
+  <main>
+    <Hero lang={lang} />
+    <Summary lang={lang} />
+    <FeaturedProjects lang={lang} />
+    <StackOverview lang={lang} />
+    <ContactCta lang={lang} />
+  </main>
+</PageLayout>

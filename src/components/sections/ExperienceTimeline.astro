@@ -1,0 +1,64 @@
+---
+import { experience } from '../../data';
+import { t, type Locale } from '../../i18n/ui';
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+const sorted = experience.sort((a, b) => a.order - b.order);
+const roleKey = lang === 'es' ? 'role' : 'role_en';
+const descKey = lang === 'es' ? 'description' : 'description_en';
+const presentLabel = t(lang, 'experience.present');
+---
+
+<section class="px-4 py-16 sm:px-6 lg:px-8">
+  <div class="mx-auto max-w-7xl">
+    <div class="mb-10">
+      <h1 class="text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
+        {t(lang, 'experience.title')}
+      </h1>
+      <p class="mt-4 text-lg text-muted-foreground">
+        {t(lang, 'experience.subtitle')}
+      </p>
+    </div>
+
+    <div class="relative">
+      <div class="absolute left-4 top-0 bottom-0 w-px bg-border md:left-1/2 md:-ml-px"></div>
+      <div class="space-y-10">
+        {sorted.map((exp, index) => {
+          const isLeft = index % 2 === 0;
+          const endDate = exp.endDate === 'Actualidad' ? presentLabel : exp.endDate;
+          return (
+            <div class="relative md:flex md:items-center md:justify-between">
+              <div class={`md:w-[45%] ${isLeft ? 'md:text-right' : 'md:order-2 md:text-left'}`}>
+                <div class="rounded-2xl border border-border bg-card p-6">
+                  <div class={`flex flex-col gap-1 ${isLeft ? 'md:items-end' : 'md:items-start'}`}>
+                    <span class="text-sm font-medium text-primary">
+                      {exp.startDate} — {endDate}
+                    </span>
+                    <h2 class="text-xl font-bold text-card-foreground">{exp.company}</h2>
+                    <p class="text-muted-foreground">{exp[roleKey]}</p>
+                    <p class="text-xs text-muted-foreground/70">{exp.location}</p>
+                  </div>
+                  <p class={`mt-4 text-card-foreground/80 ${isLeft ? 'md:text-right' : 'md:text-left'}`}>
+                    {exp[descKey]}
+                  </p>
+                  <div class={`mt-4 flex flex-wrap gap-2 ${isLeft ? 'md:justify-end' : 'md:justify-start'}`}>
+                    {exp.technologies.map((tech) => (
+                      <span class="rounded-full bg-muted px-2.5 py-1 text-xs font-medium text-muted-foreground">
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+              <div class="absolute left-4 mt-6 h-3 w-3 rounded-full bg-primary md:left-1/2 md:mt-0 md:-ml-1.5"></div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  </div>
+</section>

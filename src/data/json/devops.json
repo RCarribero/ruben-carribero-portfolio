@@ -1,0 +1,6 @@
+{
+  "order": 4,
+  "category": "DevOps y herramientas",
+  "category_en": "DevOps and tools",
+  "items": ["Docker", "Git", "GitHub", "CI/CD", "AWS", "Linux"]
+}

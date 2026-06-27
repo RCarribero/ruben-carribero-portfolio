@@ -1,0 +1,12 @@
+{
+  "order": 2,
+  "company": "Grupo Solutia",
+  "role": "Desarrollador Full Stack",
+  "role_en": "Full Stack Developer",
+  "location": "Jerez de la Frontera, Cádiz",
+  "startDate": "2022",
+  "endDate": "2024",
+  "description": "Desarrollo y mantenimiento de aplicaciones web empresariales, integración con sistemas externos y optimización de procesos de negocio.",
+  "description_en": "Development and maintenance of enterprise web applications, integration with external systems and optimization of business processes.",
+  "technologies": ["PHP", "Laravel", "JavaScript", "MySQL", "REST APIs"]
+}

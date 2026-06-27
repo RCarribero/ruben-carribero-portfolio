@@ -1,0 +1,12 @@
+{
+  "order": 3,
+  "title": "CRM Empresarial",
+  "title_en": "Enterprise CRM",
+  "summary": "Sistema de gestión de relaciones con clientes para operaciones comerciales.",
+  "summary_en": "Customer relationship management system for commercial operations.",
+  "description": "Desarrollo de un CRM a medida con gestión de leads, pipeline de ventas, historial de interacciones e integración con herramientas de comunicación empresarial.",
+  "description_en": "Development of a custom CRM with lead management, sales pipeline, interaction history and integration with business communication tools.",
+  "technologies": ["PHP", "Laravel", "MySQL", "JavaScript", "Bootstrap"],
+  "links": [{ "label": "Web", "url": "https://astro-crm-eta.vercel.app/" }],
+  "featured": true
+}

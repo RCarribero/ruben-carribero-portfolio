@@ -1,0 +1,6 @@
+{
+  "order": 3,
+  "category": "Bases de datos",
+  "category_en": "Databases",
+  "items": ["PostgreSQL", "MySQL", "SQL Server", "MongoDB"]
+}

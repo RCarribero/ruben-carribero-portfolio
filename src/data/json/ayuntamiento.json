@@ -1,0 +1,12 @@
+{
+  "order": 3,
+  "company": "Ayuntamiento de Sanlúcar de Barrameda",
+  "role": "Técnico Informático",
+  "role_en": "IT Technician",
+  "location": "Sanlúcar de Barrameda, Cádiz",
+  "startDate": "2022",
+  "endDate": "2022",
+  "description": "Gestión de infraestructura informática municipal, soporte a usuarios y desarrollo de pequeñas herramientas internas.",
+  "description_en": "Management of municipal IT infrastructure, user support and development of small internal tools.",
+  "technologies": [".NET", "SQL Server", "Windows Server", "Soporte TIC"]
+}

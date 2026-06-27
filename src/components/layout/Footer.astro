@@ -1,0 +1,23 @@
+---
+import { t, type Locale } from '../../i18n/ui';
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+const year = new Date().getFullYear();
+---
+
+<footer class="w-full border-t border-border bg-background py-8">
+  <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8">
+    <p class="text-sm text-muted-foreground">
+      {t(lang, 'footer.rights', { year })}
+    </p>
+    <div class="flex items-center gap-4">
+      <a href="https://github.com/RCarribero" target="_blank" rel="noopener noreferrer" class="text-sm text-muted-foreground hover:text-foreground">GitHub</a>
+      <a href="https://www.linkedin.com/in/ruben-carribero-garcia-850705376/" target="_blank" rel="noopener noreferrer" class="text-sm text-muted-foreground hover:text-foreground">LinkedIn</a>
+      <a href={`/${lang}/contacto/`} class="text-sm text-muted-foreground hover:text-foreground">{t(lang, 'nav.contact')}</a>
+    </div>
+  </div>
+</footer>

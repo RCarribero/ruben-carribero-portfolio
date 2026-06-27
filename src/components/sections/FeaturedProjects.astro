@@ -1,0 +1,58 @@
+---
+import { projects } from '../../data';
+import { t, type Locale } from '../../i18n/ui';
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+const featuredProjects = projects
+  .filter((p) => p.featured)
+  .sort((a, b) => a.order - b.order)
+  .slice(0, 4);
+
+const titleKey = lang === 'es' ? 'title' : 'title_en';
+const summaryKey = lang === 'es' ? 'summary' : 'summary_en';
+---
+
+<section class="px-4 py-16 sm:px-6 lg:px-8">
+  <div class="mx-auto max-w-7xl">
+    <div class="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <h2 class="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          {t(lang, 'home.featuredProjectsTitle')}
+        </h2>
+        <p class="mt-2 text-muted-foreground">
+          {t(lang, 'home.featuredProjectsSubtitle')}
+        </p>
+      </div>
+      <a
+        href={`/${lang}/proyectos/`}
+        class="text-sm font-medium text-foreground underline underline-offset-4 hover:text-muted-foreground"
+      >
+        {t(lang, 'common.viewMore')} →
+      </a>
+    </div>
+
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      {featuredProjects.map((project) => (
+        <article class="group flex flex-col rounded-2xl border border-border bg-card p-6 transition-colors hover:border-muted-foreground/30">
+          <h3 class="text-lg font-semibold text-card-foreground">
+            {project[titleKey]}
+          </h3>
+          <p class="mt-2 flex-1 text-sm text-muted-foreground">
+            {project[summaryKey]}
+          </p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            {project.technologies.slice(0, 4).map((tech) => (
+              <span class="rounded-full bg-muted px-2.5 py-1 text-xs font-medium text-muted-foreground">
+                {tech}
+              </span>
+            ))}
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

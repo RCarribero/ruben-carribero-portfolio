@@ -1,0 +1,12 @@
+{
+  "order": 5,
+  "title": "Proyecto Java OOP",
+  "title_en": "Java OOP Project",
+  "summary": "Aplicación académica orientada a objetos con Java.",
+  "summary_en": "Object-oriented academic application with Java.",
+  "description": "Proyecto educativo que aplica principios de programación orientada a objetos, patrones de diseño y buenas prácticas de desarrollo en Java.",
+  "description_en": "Educational project that applies object-oriented programming principles, design patterns and good Java development practices.",
+  "technologies": ["Java", "JavaFX", "MySQL", "JUnit"],
+  "links": [],
+  "featured": false
+}

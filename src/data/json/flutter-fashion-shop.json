@@ -1,0 +1,12 @@
+{
+  "order": 6,
+  "title": "Flutter Fashion Shop",
+  "title_en": "Flutter Fashion Shop",
+  "summary": "App de tienda de moda desarrollada con Flutter.",
+  "summary_en": "Fashion store app developed with Flutter.",
+  "description": "Aplicación móvil multiplataforma de comercio electrónico para moda, con catálogo de productos, carrito de compra y experiencia de usuario nativa en iOS y Android.",
+  "description_en": "Cross-platform mobile e-commerce application for fashion, with product catalog, shopping cart and native user experience on iOS and Android.",
+  "technologies": ["Flutter", "Dart", "Firebase"],
+  "links": [{ "label": "Web", "url": "https://flutter-fashion-shop.vercel.app/" }],
+  "featured": false
+}

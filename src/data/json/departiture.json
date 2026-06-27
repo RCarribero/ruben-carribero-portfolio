@@ -1,0 +1,12 @@
+{
+  "order": 1,
+  "title": "Departiture.es",
+  "title_en": "Departiture.es",
+  "summary": "Plataforma de búsqueda y comparación de viajes y transporte.",
+  "summary_en": "Travel and transport search and comparison platform.",
+  "description": "Desarrollo full stack de una plataforma para comparar opciones de viaje, gestionar reservas y ofrecer una experiencia de usuario optimizada en dispositivos móviles y escritorio.",
+  "description_en": "Full stack development of a platform to compare travel options, manage bookings and offer an optimized user experience on mobile and desktop devices.",
+  "technologies": ["Astro", "React", "Node.js", "PostgreSQL", "Tailwind CSS"],
+  "links": [{ "label": "Web", "url": "https://departiture.es" }],
+  "featured": true
+}

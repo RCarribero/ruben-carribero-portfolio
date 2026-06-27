@@ -1,0 +1,58 @@
+---
+import { t, getRaw, type Locale } from '../../i18n/ui';
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+
+const values = getRaw<Array<{ title: string; text: string }>>(lang, 'about.values') || [];
+---
+
+<section class="px-4 py-16 sm:px-6 lg:px-8">
+  <div class="mx-auto max-w-7xl">
+    <div class="mb-10">
+      <h1 class="text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
+        {t(lang, 'about.title')}
+      </h1>
+      <p class="mt-4 text-lg text-muted-foreground">
+        {t(lang, 'about.subtitle')}
+      </p>
+    </div>
+
+    <div class="grid gap-10 lg:grid-cols-2">
+      <div class="rounded-2xl border border-border bg-card p-8">
+        <h2 class="text-2xl font-bold text-card-foreground">
+          {t(lang, 'about.bioTitle')}
+        </h2>
+        <p class="mt-4 text-card-foreground/80">
+          {t(lang, 'about.bioText')}
+        </p>
+      </div>
+
+      <div class="rounded-2xl border border-border bg-card p-8">
+        <h2 class="text-2xl font-bold text-card-foreground">
+          {t(lang, 'about.valuesTitle')}
+        </h2>
+        <ul class="mt-4 space-y-4">
+          {values.map((value) => (
+            <li class="border-b border-border pb-4 last:border-0 last:pb-0">
+              <h3 class="font-semibold text-card-foreground">{value.title}</h3>
+              <p class="mt-1 text-sm text-muted-foreground">{value.text}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-10 rounded-2xl border border-border bg-card p-8">
+      <h2 class="text-2xl font-bold text-card-foreground">
+        {t(lang, 'about.interestsTitle')}
+      </h2>
+      <p class="mt-4 text-card-foreground/80">
+        {t(lang, 'about.interests')}
+      </p>
+    </div>
+  </div>
+</section>

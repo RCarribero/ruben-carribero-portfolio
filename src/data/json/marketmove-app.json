@@ -1,0 +1,12 @@
+{
+  "order": 7,
+  "title": "MarketMove App",
+  "title_en": "MarketMove App",
+  "summary": "Aplicación de marketplace para compraventa de productos.",
+  "summary_en": "Marketplace application for buying and selling products.",
+  "description": "Plataforma de marketplace que conecta compradores y vendedores, con gestión de anuncios, sistema de mensajería y valoraciones.",
+  "description_en": "Marketplace platform connecting buyers and sellers, with ad management, messaging system and ratings.",
+  "technologies": ["React", "Node.js", "PostgreSQL", "Tailwind CSS"],
+  "links": [{ "label": "Web", "url": "https://marketmove-app-six.vercel.app/" }],
+  "featured": false
+}

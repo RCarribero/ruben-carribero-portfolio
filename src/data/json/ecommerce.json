@@ -1,0 +1,12 @@
+{
+  "order": 4,
+  "title": "Ecommerce",
+  "title_en": "E-commerce",
+  "summary": "Tienda online con catálogo, carrito y pasarela de pago.",
+  "summary_en": "Online store with catalog, cart and payment gateway.",
+  "description": "Implementación de una plataforma de comercio electrónico completa, incluyendo gestión de productos, carrito de compra, procesamiento de pedidos y panel de administración.",
+  "description_en": "Implementation of a complete e-commerce platform, including product management, shopping cart, order processing and administration panel.",
+  "technologies": ["Node.js", "Express", "MongoDB", "React", "Stripe"],
+  "links": [{ "label": "Web", "url": "https://fashion-store-nine-teal.vercel.app/" }],
+  "featured": true
+}

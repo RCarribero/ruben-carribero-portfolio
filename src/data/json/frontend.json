@@ -1,0 +1,6 @@
+{
+  "order": 2,
+  "category": "Frontend",
+  "category_en": "Frontend",
+  "items": ["TypeScript", "JavaScript", "React", "Astro", "HTML", "CSS", "Tailwind CSS"]
+}

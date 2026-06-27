@@ -1,0 +1,17 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import ExperienceTimeline from '../../components/sections/ExperienceTimeline.astro';
+import { t } from '../../i18n/ui';
+
+const lang = 'es';
+---
+
+<PageLayout
+  title={`${t(lang, 'experience.title')} - ${t(lang, 'common.siteName')}`}
+  description={t(lang, 'experience.subtitle')}
+  lang={lang}
+>
+  <main>
+    <ExperienceTimeline lang={lang} />
+  </main>
+</PageLayout>

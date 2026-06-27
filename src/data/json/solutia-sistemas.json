@@ -1,0 +1,12 @@
+{
+  "order": 4,
+  "company": "Grupo Solutia",
+  "role": "Desarrollador de Sistemas",
+  "role_en": "Systems Developer",
+  "location": "Jerez de la Frontera, Cádiz",
+  "startDate": "2020",
+  "endDate": "2022",
+  "description": "Programación de sistemas internos, automatización de tareas y mantenimiento de aplicaciones legacy.",
+  "description_en": "Programming of internal systems, task automation and maintenance of legacy applications.",
+  "technologies": ["Java", "Spring Boot", "PostgreSQL", "Git"]
+}

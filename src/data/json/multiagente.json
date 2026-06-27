@@ -1,0 +1,12 @@
+{
+  "order": 2,
+  "title": "Plataforma Multiagente IA",
+  "title_en": "Multi-agent AI Platform",
+  "summary": "Sistema de orquestación de agentes de inteligencia artificial para automatización de procesos.",
+  "summary_en": "AI agent orchestration system for process automation.",
+  "description": "Diseño e implementación de una arquitectura multiagente que coordina modelos de lenguaje, herramientas externas y bases de conocimiento para resolver tareas complejas de forma autónoma.",
+  "description_en": "Design and implementation of a multi-agent architecture that coordinates language models, external tools and knowledge bases to solve complex tasks autonomously.",
+  "technologies": ["Python", "LangChain", "OpenAI API", "FastAPI", "Docker"],
+  "links": [],
+  "featured": true
+}

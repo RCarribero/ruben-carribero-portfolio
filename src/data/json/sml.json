@@ -1,0 +1,16 @@
+{
+  "order": 3,
+  "company": "SML",
+  "role": "Técnico de Sistemas",
+  "role_en": "Systems Technician",
+  "location": "Sanlúcar de Barrameda, Cádiz",
+  "startDate": "08/2024",
+  "endDate": "09/2024",
+  "description": "Soporte técnico e infraestructura tecnológica para el Ayuntamiento de Sanlúcar. Administración de Windows Server, gestión de redes LAN y resolución de incidencias de conectividad.",
+  "description_en": "Technical support and IT infrastructure services for the Sanlúcar Town Council (client). Windows Server administration, LAN management and resolution of connectivity incidents.",
+  "technologies": [
+    "Windows Server",
+    "Redes LAN",
+    "Soporte técnico"
+  ]
+}

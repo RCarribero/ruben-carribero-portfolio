@@ -1,0 +1,21 @@
+{
+  "order": 9,
+  "title": "Terraform Infrastructure — AWS learning lab",
+  "title_en": "Terraform Infrastructure — AWS learning lab",
+  "summary": "Laboratorio personal para modelar recursos AWS con Terraform.",
+  "summary_en": "Personal lab for modelling AWS resources with Terraform.",
+  "description": "Laboratorio formativo para modelar recursos AWS con Terraform. En esta revisión no se ejecutaron terraform init, fmt, validate, plan ni apply, y no se verificó infraestructura desplegada. Antes de plantear un uso en AWS quedan pendientes retirar del repositorio el estado y los terraform.tfvars, parametrizar backend y perfil local, restringir la política IAM de lambda:InvokeFunction, sustituir el certificado autofirmado y añadir validaciones IaC a CI.",
+  "description_en": "Educational lab for modelling AWS resources with Terraform. This review did not run terraform init, fmt, validate, plan or apply, and no deployed infrastructure was verified. Before considering use in AWS, remove the state file and terraform.tfvars from version control, parameterize the backend and local profile, restrict the IAM policy for lambda:InvokeFunction, replace the self-signed certificate and add IaC validation to CI.",
+  "technologies": [
+    "Terraform",
+    "AWS",
+    "IAM"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/RCarribero/terraform-infrastructure"
+    }
+  ],
+  "featured": false
+}

@@ -1,6 +1,13 @@
 {
-  "order": 4,
-  "category": "DevOps y herramientas",
-  "category_en": "DevOps and tools",
-  "items": ["Docker", "Git", "GitHub", "CI/CD", "AWS", "Linux"]
+  "order": 1,
+  "category": "Sistemas, Cloud y automatización",
+  "category_en": "Systems, Cloud and Automation",
+  "items": [
+    "Linux",
+    "Bash",
+    "AWS (fundamentos)",
+    "Terraform (laboratorio personal)",
+    "Git",
+    "GitHub Actions (validación sintáctica Bash)"
+  ]
 }

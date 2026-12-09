@@ -1,0 +1,21 @@
+{
+  "order": 8,
+  "title": "Linux System Administration & Bash Automation Lab",
+  "title_en": "Linux System Administration & Bash Automation Lab",
+  "summary": "Ejercicios formativos de administración Linux y automatización Bash; el workflow actual valida sintaxis con bash -n.",
+  "summary_en": "Linux administration and Bash automation learning exercises; the current workflow checks syntax with bash -n.",
+  "description": "Laboratorio formativo con ejercicios de administración de Linux y automatización mediante Bash. El workflow actual de GitHub Actions solo comprueba sintaxis con bash -n: todavía no hay pruebas funcionales ni análisis con ShellCheck. El script eliminar_archivo_parametro.sh ejecuta actualmente rm $1 sin tratamiento seguro de argumentos; debe corregirse y probarse en un entorno aislado antes de usarlo con datos importantes.",
+  "description_en": "Educational lab with Linux administration and Bash automation exercises. The current GitHub Actions workflow checks syntax with bash -n only; there are no behavioral tests or ShellCheck analysis yet. The eliminar_archivo_parametro.sh script currently runs rm $1 without safe argument handling; it should be fixed and tested in an isolated environment before use with important data.",
+  "technologies": [
+    "Linux",
+    "Bash",
+    "GitHub Actions (bash -n)"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/RCarribero/bash-linux-automation"
+    }
+  ],
+  "featured": false
+}

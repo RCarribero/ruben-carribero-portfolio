@@ -1,7 +1,7 @@
 {
   "common": {
     "siteName": "Rubén Carribero",
-    "tagline": "Desarrollador Full Stack enfocado en Backend",
+    "tagline": "Perfil junior orientado a DevOps y Cloud",
     "locale": "es",
     "themeToggle": "Cambiar tema",
     "languageToggle": "Cambiar idioma",
@@ -23,30 +23,39 @@
   },
   "home": {
     "greeting": "Hola, soy",
-    "role": "Desarrollador Full Stack especializado en Backend",
-    "description": "Construyo aplicaciones web escalables, plataformas multiagente con IA y sistemas empresariales desde Sanlúcar de Barrameda.",
+    "role": "Perfil junior orientado a DevOps y Cloud",
+    "description": "Formación DAM y SMR, certificación AWS Cloud Practitioner y práctica personal con Linux, Bash y Terraform en laboratorios. Experiencia inicial en desarrollo y soporte de sistemas.",
     "ctaProjects": "Ver proyectos",
     "ctaContact": "Contactar",
     "summaryTitle": "Trayectoria Profesional",
-    "summaryText": "Experiencia desarrollando software en entornos empresariales, desde el soporte técnico hasta el desarrollo full stack de plataformas complejas.",
+    "summaryText": "Experiencia inicial con APIs, aplicaciones web y soporte de sistemas, junto con proyectos personales de Linux/Bash y fundamentos de AWS.",
     "featuredProjectsTitle": "Proyectos Destacados",
     "featuredProjectsSubtitle": "Una selección de trabajos personales y profesionales.",
     "stackTitle": "Stack Tecnológico",
-    "stackSubtitle": "Tecnologías con las que trabajo habitualmente.",
+    "stackSubtitle": "Tecnologías y herramientas de formación y proyectos personales.",
     "contactCtaTitle": "¿Hablamos de tu próximo proyecto?",
     "contactCtaText": "Estoy abierto a nuevas oportunidades y colaboraciones.",
     "contactCtaButton": "Contactar"
   },
   "about": {
     "title": "Sobre mí",
-    "subtitle": "Conoce un poco más sobre mi trayectoria y forma de trabajar.",
+    "subtitle": "Perfil junior orientado a DevOps, Cloud Operations y sistemas.",
     "bioTitle": "Mi historia",
-    "bioText": "Soy Rubén Carribero, desarrollador full stack con especial interés por el backend, la arquitectura de software y las plataformas de inteligencia artificial. Mi camino profesional comenzó en el soporte técnico y ha evolucionado hacia el diseño y desarrollo de sistemas completos.",
+    "bioText": "Soy Rubén Carribero, técnico y desarrollador junior de Sanlúcar de Barrameda. Mi objetivo es comenzar mi trayectoria en DevOps y operaciones cloud. Tengo formación DAM y SMR, AWS Certified Cloud Practitioner y práctica personal con Linux, Bash, Git y Terraform en laboratorios. Mi experiencia inicial incluye APIs REST con Java/Spring Boot, aplicaciones web con PHP/JavaScript/MySQL y soporte Windows Server/redes LAN.",
     "valuesTitle": "Valores",
     "values": [
-      { "title": "Calidad", "text": "Código limpio, mantenible y bien probado." },
-      { "title": "Aprendizaje continuo", "text": "Siempre explorando nuevas tecnologías y patrones." },
-      { "title": "Orientación a resultados", "text": "Enfocado en resolver problemas reales de negocio." }
+      {
+        "title": "Calidad",
+        "text": "Código limpio, mantenible y bien probado."
+      },
+      {
+        "title": "Aprendizaje continuo",
+        "text": "Siempre explorando nuevas tecnologías y patrones."
+      },
+      {
+        "title": "Orientación a resultados",
+        "text": "Enfocado en resolver problemas reales de negocio."
+      }
     ],
     "interestsTitle": "Intereses",
     "interests": "Inteligencia artificial, arquitectura de software, open source, deporte y la cultura del sur de España."
@@ -75,7 +84,7 @@
   "contact": {
     "title": "Contacto",
     "subtitle": "¿Hablamos?",
-    "availability": "Disponible para incorporación — Presencial / Híbrido / Remoto / Viajes",
+    "availability": "Cádiz y Sevilla · Remoto desde España según la oferta",
     "intro": "Estoy abierto a nuevas oportunidades y colaboraciones. Si tienes un proyecto en mente o simplemente quieres saludar, no dudes en escribirme.",
     "form": {
       "name": "Nombre",

@@ -1,7 +1,7 @@
 {
   "common": {
     "siteName": "Rubén Carribero",
-    "tagline": "Full Stack Developer focused on Backend",
+    "tagline": "Junior profile focused on DevOps and Cloud",
     "locale": "en",
     "themeToggle": "Toggle theme",
     "languageToggle": "Switch language",
@@ -23,30 +23,39 @@
   },
   "home": {
     "greeting": "Hi, I'm",
-    "role": "Full Stack Developer specialized in Backend",
-    "description": "I build scalable web applications, multi-agent AI platforms and enterprise systems from Sanlúcar de Barrameda.",
+    "role": "Junior profile focused on DevOps and Cloud",
+    "description": "DAM and SMR vocational qualifications, AWS Cloud Practitioner certification, and personal Linux, Bash and Terraform lab work. Early experience in software development and systems support.",
     "ctaProjects": "View projects",
     "ctaContact": "Get in touch",
     "summaryTitle": "Professional Background",
-    "summaryText": "Experience developing software in enterprise environments, from technical support to full stack development of complex platforms.",
+    "summaryText": "Early experience with APIs, web applications and systems support, alongside personal Linux/Bash projects and AWS fundamentals.",
     "featuredProjectsTitle": "Featured Projects",
     "featuredProjectsSubtitle": "A selection of personal and professional work.",
     "stackTitle": "Tech Stack",
-    "stackSubtitle": "Technologies I work with regularly.",
+    "stackSubtitle": "Technologies and tools used in training and personal projects.",
     "contactCtaTitle": "Let's talk about your next project",
     "contactCtaText": "I'm open to new opportunities and collaborations.",
     "contactCtaButton": "Get in touch"
   },
   "about": {
     "title": "About me",
-    "subtitle": "Learn more about my journey and way of working.",
+    "subtitle": "Junior profile focused on DevOps, Cloud Operations and systems.",
     "bioTitle": "My story",
-    "bioText": "I'm Rubén Carribero, a full stack developer with a special interest in backend, software architecture and artificial intelligence platforms. My professional path began in technical support and has evolved towards the design and development of complete systems.",
+    "bioText": "I'm Rubén Carribero, a junior technician and developer based in Sanlúcar de Barrameda, Spain. My goal is to start my career in DevOps and cloud operations. I hold DAM and SMR vocational qualifications and the AWS Certified Cloud Practitioner certification, and practise Linux, Bash, Git and Terraform in personal labs. My early experience includes Java/Spring Boot REST APIs, PHP/JavaScript/MySQL web applications and Windows Server/LAN support.",
     "valuesTitle": "Values",
     "values": [
-      { "title": "Quality", "text": "Clean, maintainable and well-tested code." },
-      { "title": "Continuous learning", "text": "Always exploring new technologies and patterns." },
-      { "title": "Results-oriented", "text": "Focused on solving real business problems." }
+      {
+        "title": "Quality",
+        "text": "Clean, maintainable and well-tested code."
+      },
+      {
+        "title": "Continuous learning",
+        "text": "Always exploring new technologies and patterns."
+      },
+      {
+        "title": "Results-oriented",
+        "text": "Focused on solving real business problems."
+      }
     ],
     "interestsTitle": "Interests",
     "interests": "Artificial intelligence, software architecture, open source, sports and the culture of southern Spain."
@@ -75,7 +84,7 @@
   "contact": {
     "title": "Contact",
     "subtitle": "Let's talk",
-    "availability": "Available for hire — On-site / Hybrid / Remote / Travel",
+    "availability": "Cádiz and Seville · Remote from Spain depending on the role",
     "intro": "I'm open to new opportunities and collaborations. If you have a project in mind or just want to say hi, feel free to write me.",
     "form": {
       "name": "Name",

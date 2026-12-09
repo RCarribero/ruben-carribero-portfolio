@@ -8,13 +8,17 @@ interface Props {
   image?: string;
 }
 
-const { 
+const {
   title = 'Rubén Carribero',
-  description = 'Desarrollador Full Stack enfocado en Backend',
+  description,
   lang = 'es',
   image = '/favicon.svg'
 } = Astro.props;
 
+const defaultDescription = lang === 'en'
+  ? 'Junior profile focused on DevOps and Cloud Operations. AWS Certified Cloud Practitioner, Linux, Bash and personal Terraform labs, with early software development and systems support experience.'
+  : 'Perfil junior orientado a DevOps y Cloud Operations. AWS Certified Cloud Practitioner, Linux, Bash y laboratorios personales con Terraform. Experiencia inicial en desarrollo y soporte de sistemas.';
+const metaDescription = description ?? defaultDescription;
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site || Astro.url).toString();
 ---
 
@@ -23,16 +27,16 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site || Astro.url).toStri
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
     <meta name="theme-color" content="#171717" />
     <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={image} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:description" content={metaDescription} />
     <meta name="twitter:image" content={image} />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="sitemap" href="/sitemap-index.xml" />

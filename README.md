@@ -17,12 +17,12 @@ Bilingual (es/en) professional portfolio built with **Astro 7.x**, **Tailwind CS
 - 🌐 **Bilingual** — Spanish (default) and English, with locale-prefixed routes (`/es/`, `/en/`)
 - 🌓 **Dark/Light mode** — Toggle with `localStorage` persistence
 - 📱 **Fully responsive** — Mobile-first, adaptive navigation
-- ♿ **Accessible** — 100/100 Lighthouse a11y score, semantic HTML, ARIA attributes
+- ♿ **Accessible** — Semantic HTML and ARIA attributes
 - 🚀 **Static Site Generation** — Pre-rendered HTML for maximum performance
 - 📄 **SEO optimized** — Meta tags, Open Graph, sitemap, robots.txt
 - 📬 **Contact form** — Functional via Formspree, with confirmation page
 - 📎 **CV download** — Direct PDF download
-- 🧪 **Tested** — 30+ unit tests with Vitest
+- 🧪 **Verification history** — Dated results are documented below
 
 ---
 
@@ -109,18 +109,14 @@ src/
 
 ---
 
-## 🧪 Testing
+## 🧪 Verification history
 
-```bash
-pnpm test
-```
+The following results are historical measurements recorded on **2026-06-27**. They have not been rerun against the current repository state:
 
-Tests cover:
-- i18n helper resolution and fallbacks
-- Translation key parity (es ↔ en)
-- Data validation with Zod schemas
-- Interpolation (`{year}`, variables)
-- Build output integrity
+- Vitest: **30 tests passed**.
+- Lighthouse: **100 accessibility**, **100 best practices**, **100 SEO**, **66 performance**.
+
+Run the checks against the current checkout before treating these numbers as current results.
 
 ---
 

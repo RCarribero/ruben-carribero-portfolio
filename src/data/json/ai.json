@@ -2,5 +2,10 @@
   "order": 5,
   "category": "Inteligencia Artificial",
   "category_en": "Artificial Intelligence",
-  "items": ["OpenAI API", "LangChain", "Agentes LLM", "Prompt Engineering"]
+  "items": [
+    "OpenAI API",
+    "LangChain",
+    "Agentes LLM",
+    "Prompt Engineering"
+  ]
 }

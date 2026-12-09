@@ -3,10 +3,17 @@
   "company": "Controlnet",
   "role": "Desarrollador Full Stack",
   "role_en": "Full Stack Developer",
-  "location": "Sanlúcar de Barrameda, Cádiz",
-  "startDate": "2024",
-  "endDate": "Actualidad",
-  "description": "Desarrollo de soluciones full stack con especial énfasis en backend, arquitectura de plataformas multiagente con IA y sistemas de integración empresarial.",
-  "description_en": "Full stack development with special emphasis on backend, multi-agent AI platform architecture and enterprise integration systems.",
-  "technologies": ["Python", "Node.js", "TypeScript", "PostgreSQL", "Docker", "LangChain"]
+  "location": "Híbrido · Sanlúcar de Barrameda, Cádiz",
+  "startDate": "03/2026",
+  "endDate": "06/2026",
+  "description": "Desarrollo de APIs REST B2B con Java y Spring Boot. Colaboración en una aplicación Flutter/Dart, trabajando con Scrum y Git Flow.",
+  "description_en": "Development of B2B REST APIs with Java and Spring Boot. Contributed to a Flutter/Dart application, working with Scrum and Git Flow.",
+  "technologies": [
+    "Java",
+    "Spring Boot",
+    "Flutter",
+    "Dart",
+    "Scrum",
+    "Git Flow"
+  ]
 }

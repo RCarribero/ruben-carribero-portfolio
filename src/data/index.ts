@@ -12,9 +12,7 @@ import {
 
 import controlnet from './json/controlnet.json';
 import solutiaFullstack from './json/solutia-fullstack.json';
-import ayuntamiento from './json/ayuntamiento.json';
-import solutiaSistemas from './json/solutia-sistemas.json';
-import beep from './json/beep.json';
+import sml from './json/sml.json';
 
 import departiture from './json/departiture.json';
 import multiagente from './json/multiagente.json';
@@ -23,6 +21,8 @@ import ecommerce from './json/ecommerce.json';
 import javaOop from './json/java-oop.json';
 import flutterFashionShop from './json/flutter-fashion-shop.json';
 import marketmoveApp from './json/marketmove-app.json';
+import bashLab from './json/bash-lab.json';
+import terraformLab from './json/terraform-lab.json';
 
 import backend from './json/backend.json';
 import frontend from './json/frontend.json';
@@ -44,12 +44,12 @@ function validate<T>(items: unknown[], schema: z.ZodSchema<T>): T[] {
 }
 
 export const experience: Experience[] = validate(
-  [controlnet, solutiaFullstack, ayuntamiento, solutiaSistemas, beep],
+  [controlnet, solutiaFullstack, sml],
   ExperienceSchema
 ).sort((a, b) => a.order - b.order);
 
 export const projects: Project[] = validate(
-  [departiture, multiagente, crm, ecommerce, javaOop, flutterFashionShop, marketmoveApp],
+  [departiture, multiagente, crm, ecommerce, javaOop, flutterFashionShop, marketmoveApp, bashLab, terraformLab],
   ProjectSchema
 ).sort((a, b) => a.order - b.order);
 

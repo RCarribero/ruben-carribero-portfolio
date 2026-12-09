@@ -9,13 +9,13 @@
 
 | Campo | Valor |
 |---|---|
-| Última sesión | 2026-06-27 |
-| Fase actual | **Completada** — Proyecto desplegado en producción |
-| Estado de tarea activa | ✅ TODAS LAS TAREAS COMPLETADAS |
-| Bloqueo actual | Ninguno. Proyecto live en Vercel. |
+| Última sesión | 2026-12-09 |
+| Fase actual | Contenido actualizado en rama de revisión; el sitio live no se ha cambiado. |
+| Estado de tarea activa | PR de portfolio abierto como borrador; pendiente revisión y validación local. |
+| Bloqueo actual | No hubo checkout local para ejecutar la suite en esta sesión; las métricas históricas siguen fechadas el 2026-06-27. |
 | URL de producción | https://ruben-carribero-portfolio.vercel.app |
 | Stack confirmado | Astro 7.x + Tailwind CSS v4 + TypeScript estricto + pnpm + Vitest + Astro i18n (es/en) |
-| Design system | Stitch: `Rubén Carribero Portfolio`, design system ID `assets/9546949875725262886` (primario `#171717`) |
+| Design system | Stitch: `Rubén Carribero Portfolio`, design system ID `assets/9546949875725262886` (primario `#171717`; no se modificó el diseño) |
 
 ---
 
@@ -56,11 +56,11 @@
 | T2.2 | Layout base + navegación + footer | ✅ DONE | high | T1.4 | `PageLayout.astro`, `Header.astro`, `Footer.astro`, `ThemeToggle.astro`, `LangSwitcher.astro`. Responsive + accesible. |
 | T2.3 | Implementar Home | ✅ DONE | high | T1.4, T2.2 | Hero, summary, featured projects, stack overview, contact CTA. |
 | T2.4 | Implementar About | ✅ DONE | medium | T1.4, T2.2 | Bio, valores, intereses. |
-| T2.5 | Implementar Experience | ✅ DONE | high | T1.4, T2.2 | Timeline vertical 5 trabajos. |
+| T2.5 | Implementar Experience | ✅ DONE | high | T1.4, T2.2 | La estructura de timeline se conserva; el contenido fue corregido en la revisión del 2026-12-09. |
 | T2.6 | Implementar Projects | ✅ DONE | high | T1.4, T2.2 | Grid 5 proyectos. |
 | T2.7 | Implementar Skills | ✅ DONE | medium | T1.4, T2.2 | Stack por categorías. |
 | T2.8 | Implementar Education | ✅ DONE | low | T1.4, T2.2 | DAM + SMR. |
-| T2.9 | Implementar Contact | ✅ DONE | medium | T1.4, T2.2 | Formulario + info + CV descargable (placeholder PDF). |
+| T2.9 | Implementar Contact | ✅ DONE | medium | T1.4, T2.2 | Formulario + información de contacto + CV descargable; el PDF real queda pendiente de decidir qué datos personales publicar. |
 
 ---
 
@@ -99,8 +99,9 @@
 | R1 | Stitch MCP timeout en generación de screens | Resuelto — las pantallas se generaron en el servidor a pesar de los timeouts. |
 | R2 | Astro 7.x puede tener APIs diferentes a Astro 5.x | Medio | Documentar cualquier divergencia en AGENTS.md y SESSION_LOG.md. |
 | R3 | Astro 7.0.3 Content Collections no carga archivos | Resuelto — migración a `src/data` + Zod. |
-| R4 | Contenido (fechas, ubicaciones, descripciones) no validado por Rubén | Medio | Pendiente de validación con Rubén. El contenido actual es aproximado y debe ser revisado. |
-| R5 | Performance Lighthouse 66 en producción | Medio | Mejorable optimizando CSS/JS, lazy loading y compresión. No bloquea el MVP. |
+| R4 | Cronología y datos formativos no validados | Resuelto | Rubén confirmó fechas, empleadores, estudios, medias y ubicación en la sesión del 2026-12-09. |
+| R5 | Lighthouse performance 66 (medición del 2026-06-27) | Medio | Dato histórico, no medición actual; repetir Lighthouse cuando se valide el checkout. |
+| R6 | Laboratorios Bash/Terraform sin validación de comportamiento ni configuración de seguridad completa | Alto antes de ejecución/despliegue | Mantener tarjetas sin destacar, advertir limitaciones y no ejecutar scripts ni `terraform apply` en este cambio. |
 
 ---
 
@@ -110,12 +111,12 @@ Para el agente/orquestador que retome este proyecto:
 
 1. [x] Leer `AGENTS.md` completamente.
 2. [x] Leer `SESSION_LOG.md` (este archivo) para entender el estado exacto.
-3. [ ] Hacer deploy a Vercel con los cambios del formulario funcional.
-4. [ ] Validar contenido real (fechas, ubicaciones, descripciones de experiencia/proyectos/educación) con Rubén.
-5. [ ] Revisar y actualizar datos en `src/data/json/` según validación.
-6. [ ] Si se requiere: optimizar performance (Lighthouse performance 66 → 90+).
-7. [ ] Considerar dominio personalizado en Vercel.
-8. [ ] Añadir CV PDF real en `public/cv-ruben-carribero-portfolio.pdf`.
+3. [ ] Revisar el PR de alineación DevOps; mantenerlo sin fusionar hasta aprobación del usuario.
+4. [ ] En un checkout local, ejecutar `pnpm astro check`, `pnpm test` y `pnpm build`; validar también paridad de claves es/en, esquema, enlaces y PDF.
+5. [ ] Revisar el script de borrado Bash y los riesgos Terraform (estado/variables, IAM, certificado, CI) antes de destacar o ejecutar esos laboratorios.
+6. [ ] Decidir explícitamente si se publica el PDF completo con teléfono o una versión pública redactada.
+7. [ ] No desplegar a Vercel sin una autorización posterior explícita.
+8. [ ] Considerar dominio personalizado solo si el usuario lo solicita.
 
 ---
 
@@ -127,3 +128,4 @@ Para el agente/orquestador que retome este proyecto:
 | 2026-06-27 | Actualización post-Fase 2 + T3.1 | Orquestador |
 | 2026-06-27 | Cierre final: Fase 3 completa + deploy en Vercel | Orquestador |
 | 2026-06-27 | Formulario de contacto funcional con Formspree | Orquestador |
+| 2026-12-09 | Revisión de contenido DevOps | Se preparó el PR con la cronología validada, textos ES/EN, tarjeta Bash/Terraform con limitaciones, email profesional y calidad histórica fechada. El CV no se sustituyó en el repositorio. | Solo contenido; sin cambios visuales, sin publicación del sitio. Los dos proyectos de laboratorio quedan `featured: false`. | Ejecutar validaciones en checkout local, revisar PR y decidir si se publica una versión del CV; no desplegar hasta permiso posterior. No se crearon publicaciones sociales. | No llamar “producción” a laboratorios ni presentar métricas de 2026-06-27 como actuales. |

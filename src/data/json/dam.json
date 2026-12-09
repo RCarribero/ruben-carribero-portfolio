@@ -1,10 +1,10 @@
 {
   "order": 1,
-  "institution": "IES Alonso de Mesa",
-  "degree": "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma",
-  "degree_en": "Higher Technician in Multiplatform Application Development",
-  "startDate": "2020",
-  "endDate": "2022",
-  "description": "Formación en desarrollo de aplicaciones para móviles, escritorio y web, con especial atención a la programación orientada a objetos, bases de datos e ingeniería de software.",
-  "description_en": "Training in application development for mobile, desktop and web, with special attention to object-oriented programming, databases and software engineering."
+  "institution": "VictoriaFP / Victoria Institute of Technology",
+  "degree": "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)",
+  "degree_en": "Higher Technician in Multiplatform Application Development (DAM)",
+  "startDate": "09/2024",
+  "endDate": "06/2026",
+  "description": "Nota media: 8,7.",
+  "description_en": "Average grade: 8.7/10."
 }
